@@ -2,7 +2,7 @@
 
 **An open source [RISC-V operating system](https://open-nexus-os.io/risc-v-operating-system) written in Rust: a capability-based microkernel, userspace drivers and services, and a graphical desktop.**
 
-It targets `qemu-system-riscv64 virt` and boots to an interactive GUI — a compositor service, a virgl/virtio-gpu backend, and a declarative app platform. This is a research operating system, not a general-purpose distribution.
+It boots to an interactive desktop on a real RISC-V single-board computer — from eMMC, on all eight cores, composited on the board's own GPU, driven by USB keyboard and mouse — and in `qemu-system-riscv64 virt`, where its proof lanes run: a compositor service, a GPU backend for the board and for virtio-gpu/virgl, and a declarative app platform. Early-stage: not yet a daily driver.
 
 [Website](https://open-nexus-os.io/) · [Documentation](https://open-nexus-os.io/docs/category/the-story) · [Blog](https://open-nexus-os.io/blog) · [Discord](https://discord.gg/3sTZvH4PEq) · [Mastodon](https://mastodon.social/@open_nexus_os) · [X](https://x.com/opennexusOS) · [YouTube](https://www.youtube.com/@opennexusOS)
 
@@ -22,7 +22,7 @@ The [NEURON microkernel](https://open-nexus-os.io/capability-microkernel) keeps 
 
 - [What runs today, and what doesn't](https://open-nexus-os.io/risc-v-operating-system) — the honest state of the system
 - [The capability microkernel](https://open-nexus-os.io/capability-microkernel) — 14-syscall baseline ABI, deny-by-default capabilities, Sv39 with W^X
-- [The RISC-V desktop](https://open-nexus-os.io/risc-v-desktop) — GPU-composited windows over virtio-gpu and virgl
+- [The RISC-V desktop](https://open-nexus-os.io/risc-v-desktop) — GPU-composited windows on the board's GPU and over virtio-gpu and virgl
 - [Architecture documentation](https://open-nexus-os.io/docs/architecture/overview) — kernel, services, codebase map, validation
 - [Papers and DOIs](https://open-nexus-os.io/docs/architecture/research-and-papers) — the architecture series, self-archived on Zenodo (preprints, not peer reviewed)
 - [Roadmap](https://open-nexus-os.io/docs/intro/roadmap) — what lands next, and how real RISC-V hardware is sequenced
